@@ -1,0 +1,52 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  --primary-yellow: #FFD700;
+  --neon-yellow: #FFF700;    
+  --dark-bg: #121212;
+  --text-dark: #000;
+  --text-light: #fff;
+  --primary-aqua: #83ffe1;
+}
+
+
+.navbar-custom {
+  background-color: cyan;
+  min-height: 72px;
+  font-size: large;
+}
+
+.navbar-custom .nav-link {
+  color: white !important;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.navbar-custom .nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: white;
+  transition: width 0.3s ease;
+}
+.navbar-custom .nav-link:hover::after {
+  width: 100%;
+}
+
+.navbar-custom .nav-link:hover {
+  color: white !important;
+}
+
+.navbar-custom .navbar-brand {
+  color: white !important;
+  font-weight: bold;
+}
+.bg-aqua {
+  background-color: var(--primary-aqua) !important;
+}
